@@ -1,0 +1,29 @@
+# Eyeva BigCommerce Theme Documentation
+
+> Eyeva is a BigCommerce theme by PapaThemes. Theme is developed and supported by Papathemes
+
+Official documentation by PapaThemes. Product page: https://papathemes.com/eyeva-bigcommerce-theme/
+
+## Documentation
+
+- [Eyeva BigCommerce Theme User Guide](https://bc-eyeva-docs.papathemes.com/): Theme is developed and supported by Papathemes
+- [Blog](https://bc-eyeva-docs.papathemes.com/blog/)
+- [Release Notes](https://bc-eyeva-docs.papathemes.com/changelog.html)
+- [FAQs](https://bc-eyeva-docs.papathemes.com/faqs.html): To disable the sticky behavior of the Add to Cart box on the right side of the Product Details Page, add the following script via Script Manager:
+- [Support](https://bc-eyeva-docs.papathemes.com/support.html): If you encounter any issues, please feel free to email us at contact@papathemes.com.
+- [Update Guide](https://bc-eyeva-docs.papathemes.com/update.html): Log into your admin panel, go to Storefront > My Themes > click Update Available button appears on the theme thumbnail.
+- [Usage](https://bc-eyeva-docs.papathemes.com/usage.html)
+- [Customizing the Cart Page](https://bc-eyeva-docs.papathemes.com/usage/cart.html): Scenario 1: Cart Does Not Qualify for Free Shipping
+- [Customizing Category Pages](https://bc-eyeva-docs.papathemes.com/usage/category.html): To hide breadcrumbs and the page heading, go to Global > Page in Page Builder and select the options you want to hide:
+- [Guide: Setting Up an Contacts Product Like the Demo](https://bc-eyeva-docs.papathemes.com/usage/contacts-product.html): This section provides a step-by-step guide for setting up a contacts product that replicates the theme demo. For a live example, please visit the Contacts Demo Product.
+- [Guide: Setting Up an Eyeglasses Product Like the Demo](https://bc-eyeva-docs.papathemes.com/usage/eyeglass-product.html): This section provides a step-by-step guide for setting up an eyeglasses product that replicates the theme demo. For a live example, please visit the Eyeglass Modifiers Modal Demo Product.
+- [Get Started](https://bc-eyeva-docs.papathemes.com/usage/get-started.html): To set up the theme exactly like our demo stores, you may need to install our free app PapaThemes Widgets. This app provides additional widgets to visually build content in Page Builder without requir
+- [Setting Up the Glasses Style Home Page](https://bc-eyeva-docs.papathemes.com/usage/home-glasses.html): To start customizing the theme, log in to your admin panel. Navigate to Storefront > My Themes and click the Customize button next to the theme thumbnail.
+- [Setting Up the Laptops Style Home Page](https://bc-eyeva-docs.papathemes.com/usage/home-laptops.html): To start customizing the theme, log in to your admin panel. Navigate to Storefront > My Themes and click the Customize button next to the theme thumbnail.
+- [Quick Search](https://bc-eyeva-docs.papathemes.com/usage/keyword-suggestions.html): The keyword suggestions feature enhances the search experience by displaying popular keyword suggestions when users interact with the search box. This feature includes autocomplete functionality simil
+- [Customizing Products Display](https://bc-eyeva-docs.papathemes.com/usage/product.html): Configure the display of product cards under Page Builder > Theme Styles > Products > Product Cards:
+
+## Optional
+
+- [PapaThemes](https://papathemes.com/): BigCommerce and nopCommerce themes, apps and customization services
+- [Contact PapaThemes](https://papathemes.com/contact-us/)
